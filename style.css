@@ -104,3 +104,14 @@ footer{background:var(--d);color:#cbd5e1;padding:28px 0;font-size:.92rem}
 @media(max-width:800px){.support-fasie{flex-direction:column;align-items:flex-start}.footer-support{align-items:flex-start}}
 @media(prefers-reduced-motion:reduce){.fasie-logo,.fasie-logo-link:hover .fasie-logo,.fasie-logo-link:focus-visible .fasie-logo{transition:none;transform:none;box-shadow:none}}
 .footer-support .footer-links,.footer-support .legal-links,.footer-support .legal-nav{flex:1 1 100%}
+
+
+/* Footer partner logos and text links */
+.footer-support{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;align-items:start}
+.footer-partner{display:flex;flex-direction:column;align-items:center;gap:12px;min-width:0}
+.footer-logo-card{display:flex;align-items:center;justify-content:center;width:100%;max-width:390px;min-height:132px;padding:18px 22px;background:#fff;border-radius:14px}
+.footer-partner-logo{display:block;width:100%;max-width:300px;height:auto;max-height:112px;object-fit:contain}
+.footer-partner-logo.technology-logo{max-width:330px}
+.footer-partner-link{color:#e9ddff;text-align:center;font-weight:600;text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--b) 75%,transparent);text-underline-offset:4px;transition:color .2s ease}
+.footer-partner-link:hover,.footer-partner-link:focus-visible{color:#fff}
+@media(max-width:640px){.footer-support{grid-template-columns:1fr;gap:26px}.footer-logo-card{max-width:360px;min-height:120px}}

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 190" role="img" aria-labelledby="title desc">
+  <title id="title">Технологии — федеральный проект</title>
+  <desc id="desc">Фиолетовый графический знак федерального проекта «Технологии» и надпись.</desc>
+  <g fill="#7024d8">
+    <path d="M112 12 178 48 137 72 71 36Z"/>
+    <path d="M63 43 112 71 112 178 63 150Z"/>
+    <path d="M25 67 63 45 63 150 25 128Z"/>
+    <path d="M112 71 137 56 137 178 112 192Z" opacity="0"/>
+    <text x="198" y="105" font-family="Arial, sans-serif" font-size="55" font-weight="800" letter-spacing="-1">ТЕХНОЛОГИИ</text>
+    <text x="200" y="143" font-family="Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="1">ФЕДЕРАЛЬНЫЙ</text>
+    <text x="200" y="172" font-family="Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="1">ПРОЕКТ</text>
+  </g>
+</svg>
